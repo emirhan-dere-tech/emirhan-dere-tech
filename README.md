@@ -7,8 +7,7 @@
 ## About Me
 - **Currently working on**: Sr Fullstack Developer
 - **Currently learning**: Gen AI
-- **Gmail**: emirhan.dere.tech@gmail.com
-- **Telegram**: https://t.me/devw3b3
+- **Gmail**: emirhandere333@gmail.com
 
 ## Tech Stack:
 
